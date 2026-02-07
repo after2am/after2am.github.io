@@ -4,20 +4,63 @@
     <meta charset="UTF-8">
     <title>after2amの学習ログ</title>
     <style>
-        body { font-family: sans-serif; text-align: center; padding: 50px; background-color: #f4f4f4; }
-        .card { background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 20px; max-width: 500px; margin: auto; }
-        h1 { color: #333; }
-        .status { color: #28a745; font-weight: bold; }
+        /* 全体の設定 */
+        body { font-family: sans-serif; background-color: #f4f4f4; margin: 0; padding: 20px; text-align: center; }
+        
+        /* タイルを並べるための「入れ物」の設定 */
+        .container {
+            display: flex;       /* 横に並べる */
+            flex-wrap: wrap;    /* 入りきらなくなったら折り返す */
+            justify-content: center; /* 中央に寄せる */
+            gap: 20px;          /* タイル同士のすきま */
+            max-width: 1000px;
+            margin: 20px auto;
+        }
+
+        /* タイル（カード）1枚ずつの設定 */
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 280px;      /* タイルの横幅 */
+            text-align: left;  /* 文字は左寄せ */
+            transition: 0.3s;  /* ふわっと動かす */
+        }
+
+        /* マウスを乗せた時の動き（iPadだとタップ時） */
+        .card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+        .status { color: #28a745; font-weight: bold; font-size: 0.9em; }
+        h2 { font-size: 1.2em; color: #333; margin-top: 0; }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>after2am's Portforio</h1>
-        <p class="status">🚀 IT職業訓練 開始準備中</p>
-        <p>GitHub Pagesを立ち上げました！<br>
-        これからここで学んだことや作ったものを公開していきます。</p>
-        <hr>
-        <p>まずはHTMLとGitHubの使いかたを勉強中です。</p>
+
+    <h1>after2am's Portfolio</h1>
+    <p>IT職業訓練の記録をここに貯めていきます。</p>
+
+    <div class="container">
+
+        <div class="card">
+            <p class="status">DONE</p>
+            <h2>🚀 サイト開設！</h2>
+            <p>GitHub Pagesを使って自分のページを作りました。まずはここが全てのスタート地点。</p>
+        </div>
+
+        <div class="card">
+            <p class="status">LEARNING</p>
+            <h2>🎨 タイル型デザイン</h2>
+            <p>CSSの「Flexbox」という機能を使って、タイルを並べる練習をしています。</p>
+        </div>
+
+        <div class="card">
+            <p class="status">TODO</p>
+            <h2>📖 訓練校の準備</h2>
+            <p>これから学ぶ言語や環境構築について、少しずつ記事を増やしていく予定です。</p>
+        </div>
+
     </div>
+
 </body>
 </html>
